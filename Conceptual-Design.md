@@ -49,4 +49,18 @@
 |  |Portability|
 |  |Maintenance|
 |   |Cost|
+|4|Power consumption|
+| |Ease of use|
+|  |Portability|
+|  |Maintenance|
+|   |Cost|
+
+## Engineering Design-4
+Activity No 1.1: Subsytem List
+|Sl.No|Subsytem|
+|:---:|:---:|
+|1|
+|2|
+
+Activity Np 1.2:Interaction details
 
