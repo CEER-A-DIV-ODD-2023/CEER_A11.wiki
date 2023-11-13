@@ -1,4 +1,4 @@
-# Engineering Design-2
+# Engineering Design-1
 
 ## Fuction Tree
 
@@ -8,7 +8,7 @@
 
 ## Concept Selection
 
-# Engineering Design-3
+# Engineering Design-2
 ## Assign Weights to the objects
 |Objective|Weights|
 |:-----:|:--------:|
@@ -55,7 +55,7 @@
 |  |Maintenance|
 |   |Cost|
 
-## Engineering Design-4
+## Engineering Design-3
 Activity No 1.1: Subsytem List
 |Sl.No|Subsytem|
 |:---:|:---:|
