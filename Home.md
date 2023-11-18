@@ -1,3 +1,4 @@
+
 # The Engineering Exploration
 ## Introduction
 Team Number: A11
@@ -11,8 +12,10 @@ Need Statment:Dealer needs a mini power generating machine.
 | Sl. no. | Name | Branch | Place | Photo |
 |---------|------|--------|-------|-------|
 |1.      |NISHCHAL HOSAMANI|CHEMICAL|BELAGVI|
-|2.      |PRATIK BUDAKE|MECHANICAL|BELGAVI| |       
+|2.      |PRATIK BUDAKE|MECHANICAL|BELGAVI|<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A11/assets/147231680/411abf19-dbb0-4820-b784-4cab77c4dd62" height="100" width="100">     
 |3.      |ROOPA GODALKUNARAGI|CIVIL|BELGAVI|         |
-|4.      |VIRAJ KADAM|MECHANICAL|BELGAVI|![WhatsApp Image 2023-10-25 at 1 28 05 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A11/assets/146185787/579f59ed-3901-456f-9264-ed1b6b980d1d)|
+|4.      |VIRAJ KADAM|MECHANICAL|BELGAVI|<img src="![IMG-20231104-WA0011](https://github.com/CEER-A-DIV-ODD-2023/CEER_A11/assets/147231680/f9f2c298-8c43-40dc-9049-ccdae6df769e" height="100" width="100">
+
+
 
 
