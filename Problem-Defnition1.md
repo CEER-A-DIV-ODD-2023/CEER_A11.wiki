@@ -1,5 +1,5 @@
 ## Problem Defination 1.1
-To design a mini power generating windmill which can convert kinetic energy to electrical energy.The machine should be portable,the size of the machine should be 2cubic feet.The machine should be made within the range of 3000.
+To design a mini power generating windmill.
 Need Statement:-
 Mini Power Generated Windmill
 |Sl.No.|Question|Answers|Objective|Function|Constraints|
@@ -46,7 +46,7 @@ Mini Power Generated Windmill
 |4|Indicator|
 
 ## Problem Defination 1.2
-The model should able to convert the kinetic energy into electrical energy with the help of DC motor and which then has to be suppplied to the Current converter.
+The model which can convert kinetic energy to electrical energy.The machine should be portable,the size of the machine should be 2cubic feet.The machine should be made within the range of 3000.The model should able to convert the kinetic energy into electrical energy with the help of Generator and which then has connected.
 
 
 
