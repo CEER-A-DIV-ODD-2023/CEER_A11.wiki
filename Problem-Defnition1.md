@@ -15,7 +15,7 @@ Mini Power Generated Windmill
 |9|Should the amount of power generated be displayed?|Yes|   |Yes|
 |10|Indication when the current is fully stored in it|Indicator|  |Yes|
 ## Problem Definition
-The Mini Power Generating Mindmill is used for Converting the kinetic energy into electrical energy with the help of generator.The size of the machine which should not exceed 2 cubic feet and the machine should be made within the range of rs.3000.
+The Mini Power Generating Windmill is used for Converting the kinetic energy into electrical energy with the help of generator.The size of the machine which should not exceed 2 cubic feet and the machine should be made within the range of rs.3000.
 
 
 ### Basic Survey and Requirments
