@@ -14,7 +14,7 @@ Mini Power Generated Windmill
 |8|Where all should the generated power be supplied?|Inverter/direct supply to switch boards|  |Yes|
 |9|Should the amount of power generated be displayed?|Yes|   |Yes|
 |10|Indication when the current is fully stored in it|Indicator|  |Yes|
-## Problem Definition
+## Problem Definition 1.1
 The Mini Power Generating Windmill is used for Converting the kinetic energy into electrical energy with the help of generator.The size of the machine which should not exceed 2 cubic feet and the machine should be made within the range of rs.3000.
 
 
