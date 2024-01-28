@@ -1,5 +1,5 @@
 
-# The Engineering Exploration 1.1
+# The Engineering Exploration 
 ## Introduction
 Team Number: A11
 
